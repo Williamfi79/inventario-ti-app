@@ -1,0 +1,9 @@
+{
+  "name": "Inventario TI App",
+  "short_name": "InventarioTI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#263238",
+  "description": "Aplicacion responsive para inventario y soporte TI."
+}
